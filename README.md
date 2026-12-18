@@ -8,13 +8,13 @@ Tsyss Standard описывает, как рисовать физическую 
 
 ## DIY-проект «Из двоичной системы в десятичную»
 
-Этот хобби-проект я разработал для крупной компании, чтобы показать, как из нулей и единиц складывается число. **Справа** восемью тумблерами задаёте двоичный код. **Слева** три семисегментных индикатора показывают его десятичное значение от 0 до 255.
+Этот хобби-проект я разработал для крупной компании, чтобы показать, как из нулей и единиц складывается число. На лицевой панели **слева** восемью тумблерами задаёте двоичный код. **Справа** три семисегментных индикатора показывают его десятичное значение от 0 до 255.
 
 Например, выставьте `00101010`. Единицы стоят в разрядах со значениями 32, 8 и 2. Сложите их и получите **42** — это число и должны показать индикаторы.
 
 ### Физическая разводка
 
-На монтажном чертеже можно проследить путь каждого провода от одного контакта до другого. Справа видны восемь тумблеров, в центре — Arduino Nano, слева — три узла индикации.
+На монтажном чертеже показан **вид сзади**, поэтому левая и правая стороны меняются местами. Здесь можно проследить путь каждого провода от одного контакта до другого. Справа видны восемь тумблеров, в центре — Arduino Nano, слева — три узла индикации.
 
 [![Физическая разводка преобразователя с тремя индикаторами слева и восемью тумблерами справа](examples/binary-to-decimal/wiring.png)](examples/binary-to-decimal/wiring.svg)
 
@@ -38,4 +38,4 @@ Tsyss Standard описывает, как рисовать физическую 
 
 ## English summary
 
-Tsyss Standard 2.7 is an open specification for physical wiring diagrams based on manufacturer datasheets, component geometry and actual pin locations. The DIY example uses eight switches on the right to set a binary number and three seven-segment displays on the left to show its decimal value. The drawings are untested drafts. See the [verification notes](examples/binary-to-decimal/AUDIT.md) before building. The full standard is in Russian.
+Tsyss Standard 2.7 is an open specification for physical wiring diagrams based on manufacturer datasheets, component geometry and actual pin locations. The DIY example uses eight switches on the left of the front panel to set a binary number and three seven-segment displays on the right to show its decimal value. The wiring diagram shows the rear view. The drawings are untested drafts. See the [verification notes](examples/binary-to-decimal/AUDIT.md) before building. The full standard is in Russian.
