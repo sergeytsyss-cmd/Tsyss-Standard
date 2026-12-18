@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tsyss-standard",
+  "version": "1.0.0",
+  "description": "Draw and audit physical wiring diagrams against Tsyss Standard 2.7 in English or Russian.",
+  "author": {"name": "Sergey Tsyss"},
+  "license": "CC-BY-4.0",
+  "repository": "https://github.com/sergeytsyss-cmd/Tsyss-Standard",
+  "keywords": ["electronics", "wiring", "pinout", "SVG", "монтажные схемы"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tsyss Standard",
+        "shortDescription": "Draw and audit wiring diagrams",
+        "longDescription": "Trace physical connections from pin to pin. Use manufacturer datasheets, package drawings and your approved netlist to prepare vector wiring diagrams under Tsyss Standard 2.7. Review electrical connectivity and physical layout separately, record unverified details and export PNG previews where rendering tools are available. Includes the full English and Russian editions. Free to use under CC BY 4.0.\n\nСоздавайте и проверяйте монтажные чертежи по Tsyss Standard 2.7. Сопоставляйте распиновки с документацией производителя, проверяйте геометрию и соединения, получайте SVG, превью PNG при наличии средств экспорта и отчёт о неподтверждённых данных. Обе редакции включены полностью. Бесплатно, CC BY 4.0.",
+        "developerName": "Sergey Tsyss",
+        "category": "Developer Tools",
+        "websiteURL": "https://github.com/sergeytsyss-cmd/Tsyss-Standard",
+        "defaultPrompt": [
+          "Check my wiring drawing against the attached netlist and datasheets. List unverified pins.",
+          "Подготовь монтажный чертёж по приложенной схеме и даташитам, экспортируй SVG и PNG и проведи аудит.",
+          "Compare the rear view of my panel with the connector drawing and flag orientation conflicts."
+        ],
+        "logo": "./assets/logo.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
